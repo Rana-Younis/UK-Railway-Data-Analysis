@@ -1,6 +1,6 @@
 # 🚆 UK Railway Data Analysis & Revenue Leakage Dashboard
 
-**👤 Prepared by:** Rana Yasser Younis
+**👤 Prepared by:** Rana Younis
 Data Analyst | Ain Shams University Graduate
 
 > 🎓 **Graduation project** of the **Digital Egypt Pioneers Initiative (DEPI)** Data Analysis track, completed as a team. This repository contains my part of the project.
